@@ -1,0 +1,7 @@
+- [ ] gestion refresh token
+- [ ] gestion front-end nom d'utlisateur ou email déjà pris.
+- [ ] validation de l'inscription avec email
+- [ ] mise en place websocket 
+- [ ] canal publique basique pour afficher le nombre de personnes connectées
+- [ ] canal restreint basique pour afficher l'heure du jeu ( 1j IRL = 1 mois IG)
+- [ ] mise en place environnement Webstorm qui centralise tous les process (db management, gulp, npm, bower, debugger, etc.)
