@@ -14,4 +14,6 @@
 - [ ] transformation de l'onglet de chat en menu avec 3 onglets : general / alliance / MP
 - [ ] ajout de la possibilité de connaitre les joueurs précis qui sont dans le chat en intéragissant avec le compteur d'utilisateur en haut à hauche du chat
 
+- BONUS
+- [ ] race egyptienne
 
