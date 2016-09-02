@@ -12,7 +12,10 @@
 - [ ] notification de nouveau message parametre en on/off sur l'onglet du navigateur
 - [ ] modification de l'onglet de chat courant pour y afficher le nombre de messages non lus
 - [ ] transformation de l'onglet de chat en menu avec 3 onglets : general / alliance / MP
-- [ ] ajout de la possibilité de connaitre les joueurs précis qui sont dans le chat en intéragissant avec le compteur d'utilisateur en haut à hauche du chat
+- [ ] ajout de la possibilité de connaitre les joueurs précis qui sont dans le chat en intéragissant avec le compteur d'utilisateur en haut à gauche du chat
+
+- CORE
+- [ ] implémenter une boucle principale / fonction principale qui sert de "coeur" à l'applicaiton et qui manage les restant des autres modules.
 
 - BONUS
 - [ ] race egyptienne
